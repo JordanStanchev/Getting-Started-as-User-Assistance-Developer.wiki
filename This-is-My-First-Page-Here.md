@@ -1,4 +1,4 @@
-
+![An image of a bird. ](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/Picture1.jpg)
 
 
 
