@@ -1,4 +1,4 @@
-[Jordan Stanchev](mailto:my_mail@gmail.com)
+
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
@@ -17,6 +17,7 @@
 ## more text
 #### heading 3
 
+[Jordan Stanchev](mailto:my_mail@gmail.com)
 
 # Table of Contents
 1. [My Topic Title](#My-Topic-Title)
