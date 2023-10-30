@@ -8,8 +8,8 @@ The contact person for the documentation project is _**[jordan.stanchev@jpdocu.c
 
 |Topic Title | Information type | Description | Responsible Person|  Status | Link |
 | --| --- | --- | -- | -- | -- |
-|What is Microsoft Word?| Concept | Use it to provide conceptual information, answering the question "What is this?" | Scott | not started | |
-| How to Create a New Document (Creating New Document)  | Task |   | Ana | not started ||
+|What is Microsoft Word?| Concept | Use it to provide conceptual information, answering the question "What is this?" | Scott | in progress | https://github.com/corbin-11/TWPortfolio/wiki |
+| How to Create a New Document (Creating New Document)  | Task |  https://github.com/anacgarciam/TechWriting_Portfolio/wiki/How-to-Create-a-New-Document | Ana | in progress||
 | How to Insert an Image | Task |  | Scott | not started ||
 | How to Export to PDF | Task| | Scott | not started |  |
 | How to Create Bullet Points | Task|  | Scott  | not started ||
