@@ -15,7 +15,6 @@ The contact person for the documentation project is _**[jordan.stanchev@jpdocu.c
 | Create a new document | Task|  |  | not started ||
 | Opening an existing document | Task|  |  | in progress | https://github.com/n-boshnakov/technical-writing-practice/wiki/Opening-an-Existing-Microsoft-Office-Excel-Document |
 | Save an open document | Task |  | | not started ||
-| Saving the open document with another title | Task|  | | in progress | https://github.com/MartinKalchev/TechnicalWriting/wiki/Saving-the-open-document-with-another-title-in-Excel
- |
+| Saving the open document with another title | Task|  | | in progress | https://github.com/MartinKalchev/TechnicalWriting/wiki/Saving-the-open-document-with-another-title-in-Excel|
 | Formatting text | Reference | Just describe what formatting options are available | | not started |
 
