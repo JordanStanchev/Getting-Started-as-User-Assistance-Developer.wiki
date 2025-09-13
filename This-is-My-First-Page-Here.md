@@ -1,7 +1,6 @@
 
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
-
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com) 
 
 ![An image of a bird. ](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/Picture1.jpg)
 
