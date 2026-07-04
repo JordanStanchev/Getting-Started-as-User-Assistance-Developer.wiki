@@ -16,7 +16,7 @@ By following these steps, you will add the `write-the-docs` skill to a claude.ai
 1. Go to [claude.ai](https://claude.ai) and sign in.
 2. In the left sidebar, click the **Projects** icon.
 3. Click **New project**.
-4. Give your project a name, for example: `UA Developer Course`.
+4. Give your project a name, for example: `Technical Writer Course`.
 5. Click **Create project**.
 
 ### Part 2: Add the write-the-docs Skill
@@ -50,7 +50,7 @@ Claude produces a complete documentation page that follows the correct structure
 
 You want to write a Task page explaining how to divide numbers in the Calculator app.
 
-1. You open your `UA Developer Course` project on claude.ai.
+1. You open your `Technical Writer Course` project on claude.ai.
 2. You activate the `write-the-docs` skill via **+** > **Skills** > **Manage skills**.
 3. You type in the chat:
    > Write a Task page for new users of the Calculator app explaining how to divide two numbers.
