@@ -15,7 +15,7 @@ By following these steps, you will install the `write-the-docs` skill in your Gi
 1. Open your wiki repository folder on your computer.
 2. Create a new folder named `.claude` at the root of the repository (if it does not already exist).
 3. Inside `.claude`, create a subfolder named `skills`.
-4. Download the skill file `write-the-docs.md` from the [Skill for Technical Writers](Skill-for-Technical-Writers-README) page in the course wiki.
+4. Download the skill file `write-the-docs.md` from the [skill-for-technical-writers](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/tree/master/skill-for-technical-writers) folder in the course repository.
 5. Copy `write-the-docs.md` into the `.claude/skills/` folder you created.
 6. Save all changes and commit them to your repository.
 
